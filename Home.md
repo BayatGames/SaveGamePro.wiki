@@ -8,17 +8,19 @@ You can save everything and load it back see the supported types by Save Game Pr
 
 We currently support 47 types. you can suggest your new types to us.
 
-[:sparkles: Suggest missing data type](https://github.com/EmpireAssets/SaveGamePro/issues)
+[:sparkles: Suggest a data type that we have missed](https://github.com/EmpireAssets/SaveGamePro/issues)
+
+[Find the **Save Game Free** on Unity Asset Store](https://www.assetstore.unity3d.com/#!/content/81519)
 
 ## Features
-- Fast (We are using BinaryWriter and BinaryReader to save and load)
-- Secure (AES is under development)
-- [Built-in Supported Types](#supported-types)
-- Cross-Platform (We are supporting all platforms that Unity supports, but we might not tested some of them) (We use PlayerPrefs for WebGL and other WebPlayers)
-- Easy to use (You can call Save and Load method to do anything)
-- Custom Types (You can your own type to Save Game Pro types)
-- Well Documentation
-- Examples and Tutorials
+- **Fast** (We are using BinaryWriter and BinaryReader to save and load)
+- **Secure** (AES is under development)
+- [**Built-in Supported Types**](#supported-types)
+- **Cross-Platform** (We are supporting all platforms that Unity supports, but we might not tested some of them) (We use PlayerPrefs for WebGL and other WebPlayers)
+- **Easy to use** (You can call Save and Load method to do anything)
+- **Custom Types** (You can your own type to Save Game Pro types)
+- **Well Documentation**
+- **Examples and Tutorials**
 
 ## Supported Types
 Let us sort it in Alphabetical:
@@ -70,11 +72,11 @@ Let us sort it in Alphabetical:
 46. [Vector4](https://docs.unity3d.com/ScriptReference/Vector4.html)
 47. [WheelCollider](https://docs.unity3d.com/ScriptReference/WheelCollider.html)
 
-[:sparkles: Suggest missing data type](https://github.com/EmpireAssets/SaveGamePro/issues)
+[:sparkles: Suggest a data type that we have missed](https://github.com/EmpireAssets/SaveGamePro/issues)
 
 ## An Example
-You can save and load your game data using `SaveGame` class api:
-```
+You can save and load your game data using **`SaveGame`** class api:
+```csharp
 // Saving character position (rotation and scale also saved)
 SaveGame.Save<Transform> (myCharacter.transform, "mycharacter");
 
@@ -88,3 +90,10 @@ if (SaveGame.Exists ("mycharacter")) {
 }
 ```
 It is very simple example that show how it is easy to use Save Game Pro to save and load game data.
+
+## We Are Waiting for You
+We are waiting for your **Reviews**, **Ratings** and **Comments**.
+
+Give us some feedback.
+
+Made with :heart: by Bayat.
