@@ -6,21 +6,85 @@ Because Save Game Pro has bunch of features that let you save and load your data
 
 You can save everything and load it back see the supported types by Save Game Pro.
 
+We currently support 47 types. you can suggest your new types to us.
+
+[:sparkles: Suggest missing data type](https://github.com/EmpireAssets/SaveGamePro/issues)
+
+## Features
+- Fast (We are using BinaryWriter and BinaryReader to save and load)
+- Secure (AES is under development)
+- [Built-in Supported Types](#supported-types)
+- Cross-Platform (We are supporting all platforms that Unity supports, but we might not tested some of them) (We use PlayerPrefs for WebGL and other WebPlayers)
+- Easy to use (You can call Save and Load method to do anything)
+- Custom Types (You can your own type to Save Game Pro types)
+- Well Documentation
+- Examples and Tutorials
+
 ## Supported Types
 Let us sort it in Alphabetical:
+1. [AudioClip](https://docs.unity3d.com/ScriptReference/AudioClip.html)
+2. [BoneWeight](https://docs.unity3d.com/ScriptReference/BoneWeight.html)
+3. [bool](https://msdn.microsoft.com/en-us/library/c8f5xwh7.aspx)
+4. [Bounds](https://docs.unity3d.com/ScriptReference/Bounds.html)
+5. [BoxCollider](https://docs.unity3d.com/ScriptReference/BoxCollider.html)
+6. [BoxCollider2D](https://docs.unity3d.com/ScriptReference/BoxCollider2D.html)
+7. [byte](https://msdn.microsoft.com/en-us/library/5bdb6693.aspx)
+8. [CapsuleCollider](https://docs.unity3d.com/ScriptReference/CapsuleCollider.html)
+9. [CapsuleCollider2D](https://docs.unity3d.com/ScriptReference/CapsuleCollider2D.html)
+10. [char](https://msdn.microsoft.com/en-us/library/x9h8tsay.aspx)
+11. [Color](https://docs.unity3d.com/ScriptReference/Color.html)
+12. [Color32](https://docs.unity3d.com/ScriptReference/Color32.html)
+13. [CompositeCollider2D](https://docs.unity3d.com/ScriptReference/CompositeCollider2D.html)
+14. [decimal](https://msdn.microsoft.com/en-us/library/364x0z75.aspx)
+15. [double](https://msdn.microsoft.com/en-us/library/678hzkk9.aspx)
+16. [EdgeCollider2D](https://docs.unity3d.com/ScriptReference/EdgeCollider2D.html)
+17. [Enum](https://msdn.microsoft.com/en-us/library/system.enum(v=vs.110).aspx) or [enum](https://msdn.microsoft.com/en-us/library/sbbt4032.aspx)
+18. [float](https://msdn.microsoft.com/en-us/library/b1e65aza.aspx)
+19. [Gradient](https://docs.unity3d.com/ScriptReference/Gradient.html)
+20. [GradientAlphaKey](https://docs.unity3d.com/ScriptReference/GradientAlphaKey.html)
+21. [GradientColorKey](https://docs.unity3d.com/ScriptReference/GradientColorKey.html)
+22. [int](https://msdn.microsoft.com/en-us/library/5kzh1b5w.aspx)
+23. [long](https://msdn.microsoft.com/en-us/library/ctetwysk.aspx)
+24. [Material](https://docs.unity3d.com/ScriptReference/Material.html)
+25. [Matrix4x4](https://docs.unity3d.com/ScriptReference/Matrix4x4.html)
+26. [Mesh](https://docs.unity3d.com/ScriptReference/Mesh.html)
+27. [MeshCollider](https://docs.unity3d.com/ScriptReference/MeshCollider.html)
+28. [PolygonCollider2D](https://docs.unity3d.com/ScriptReference/PolygonCollider2D.html)
+29. [Quaternion](https://docs.unity3d.com/ScriptReference/Quaternion.html)
+30. [Rect](https://docs.unity3d.com/ScriptReference/Rect.html)
+31. [Rigidbody](https://docs.unity3d.com/ScriptReference/Rigidbody.html)
+32. [Rigidbody2D](https://docs.unity3d.com/ScriptReference/Rigidbody2D.html)
+33. [sbyte](https://msdn.microsoft.com/en-us/library/d86he86x.aspx)
+34. [short](https://msdn.microsoft.com/en-us/library/ybs77ex4.aspx)
+35. [SphereCollider](https://docs.unity3d.com/ScriptReference/SphereCollider.html)
+36. [Sprite](https://docs.unity3d.com/ScriptReference/Sprite.html)
+37. [string](https://msdn.microsoft.com/en-us/library/362314fe.aspx)
+38. [TerrainCollider](https://docs.unity3d.com/ScriptReference/TerrainCollider.html)
+39. [Texture2D](https://docs.unity3d.com/ScriptReference/Texture2D.html)
+40. [Transform](https://docs.unity3d.com/ScriptReference/Transform.html)
+41. [uint](https://msdn.microsoft.com/en-us/library/x0sksh43.aspx)
+42. [ulong](https://msdn.microsoft.com/en-us/library/t98873t4.aspx)
+43. [ushort](https://msdn.microsoft.com/en-us/library/cbf1574z.aspx)
+44. [Vector2](https://docs.unity3d.com/ScriptReference/Vector2.html)
+45. [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html)
+46. [Vector4](https://docs.unity3d.com/ScriptReference/Vector4.html)
+47. [WheelCollider](https://docs.unity3d.com/ScriptReference/WheelCollider.html)
 
-1. [BoneWeight](https://docs.unity3d.com/ScriptReference/BoneWeight.html)
-2. [bool](https://msdn.microsoft.com/en-us/library/c8f5xwh7.aspx)
-3. [Bounds](https://docs.unity3d.com/ScriptReference/Bounds.html)
-4. [Box Collider](https://docs.unity3d.com/ScriptReference/BoxCollider.html)
-5. [Box Collider 2D](https://docs.unity3d.com/ScriptReference/BoxCollider2D.html)
-6. [byte](https://msdn.microsoft.com/en-us/library/5bdb6693.aspx)
-7. [Capsule Collider](https://docs.unity3d.com/ScriptReference/CapsuleCollider.html)
-8. [Capsule Collider 2D](https://docs.unity3d.com/ScriptReference/CapsuleCollider2D.html)
-9. [char](https://msdn.microsoft.com/en-us/library/x9h8tsay.aspx)
-10. [Color](https://docs.unity3d.com/ScriptReference/Color.html)
-11. [Color32](https://docs.unity3d.com/ScriptReference/Color32.html)
-12. [Composite Collider 2D](https://docs.unity3d.com/ScriptReference/CompositeCollider2D.html)
-13. [decimal](https://msdn.microsoft.com/en-us/library/364x0z75.aspx)
-14. [double](https://msdn.microsoft.com/en-us/library/678hzkk9.aspx)
-15. [Edge Collider 2D](https://docs.unity3d.com/ScriptReference/EdgeCollider2D.html)
+[:sparkles: Suggest missing data type](https://github.com/EmpireAssets/SaveGamePro/issues)
+
+## An Example
+You can save and load your game data using `SaveGame` class api:
+```
+// Saving character position (rotation and scale also saved)
+SaveGame.Save<Transform> (myCharacter.transform, "mycharacter");
+
+// Load the character position if we have any saved data. (rotation and scale also loaded)
+if (SaveGame.Exists ("mycharacter")) {
+    SaveGame.Load<Transform> ("mycharacter", myCharacter.transform);
+} else {
+
+    // Set character to it's default position if there is no saved position.
+    myCharacter.transform.position = myCharacterDefaultPosition;
+}
+```
+It is very simple example that show how it is easy to use Save Game Pro to save and load game data.
