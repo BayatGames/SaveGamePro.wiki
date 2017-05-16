@@ -12,6 +12,8 @@ We currently support 47 types. you can suggest your new types to us.
 
 [Find the **Save Game Free** on Unity Asset Store](https://www.assetstore.unity3d.com/#!/content/81519)
 
+[Take a look at online version of the Save Game Pro package documentation](https://docs.google.com/document/d/1vMINzTsVU2uTM6rwsiy-v4gLbL4DfMfCKIFYyS25E18/pub)
+
 ## Features
 - **Fast** (We are using BinaryWriter and BinaryReader to save and load)
 - **Secure** (AES is under development)
