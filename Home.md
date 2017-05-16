@@ -91,6 +91,29 @@ if (SaveGame.Exists ("mycharacter")) {
 ```
 It is very simple example that show how it is easy to use Save Game Pro to save and load game data.
 
+[Take a look at examples](https://github.com/EmpireAssets/SaveGamePro/wiki/Examples)
+
+## API Documentation
+`SaveGame.Save<T> (string identifier, T data);`: Saves a data with the identifier.
+
+`SaveGame.Save<T> (string identifier, T[] data);`: Saves an array of data with the identifier.
+
+`SaveGame.Save<T> (string identifier, T[,] data);`: Saves an 2d array of data with the identifier.
+
+`SaveGame.Save<T> (string identifier, T[,,] data);`: Saves an 2d array of data with the identifier.
+
+`SaveGame.Load<T> (string identifier);`: Loads a data using the identifier.
+
+`SaveGame.Load<T> (string identifier, T outputObject);`: Loads a data using the identifier and outputs the loaded data to the object.
+
+`SaveGame.LoadArray<T> (string identifier);`: Loads an array of data using the identifier.
+
+`SaveGame.LoadArray<T> (string identifier, T outputObjects);`: Loads an array of data using the identifier and outputs the loaded data to the object.
+
+`SaveGame.Load2DArray<T> (string identifier);`: Loads an 2d array of data using the identifier.
+
+`SaveGame.Load2DArray<T> (string identifier, T[,] outputObjects);`: Loads an 2d array of data using the identifier and outputs the loaded data to the object.
+
 ## We Are Waiting for You
 We are waiting for your **Reviews**, **Ratings** and **Comments**.
 
