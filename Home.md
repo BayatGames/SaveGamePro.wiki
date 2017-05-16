@@ -74,6 +74,8 @@ Let us sort it in Alphabetical:
 
 [:sparkles: Suggest a data type that we have missed](https://github.com/EmpireAssets/SaveGamePro/issues)
 
+[:book: Learn How to Create your own data type saver?](https://github.com/EmpireAssets/SaveGamePro/wiki/How-to-create-custom-data-type%3F)
+
 ## An Example
 You can save and load your game data using **`SaveGame`** class api:
 ```csharp
