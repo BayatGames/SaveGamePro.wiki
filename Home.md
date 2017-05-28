@@ -73,6 +73,11 @@ Let us sort it in Alphabetical:
 45. [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html)
 46. [Vector4](https://docs.unity3d.com/ScriptReference/Vector4.html)
 47. [WheelCollider](https://docs.unity3d.com/ScriptReference/WheelCollider.html)
+48. [SortingGroup](https://docs.unity3d.com/ScriptReference/SortingGroup.html) (Added in 1.2.2)
+49. [InputField](https://docs.unity3d.com/ScriptReference/InputField.html) (Added in 1.2.2)
+49. [Toggle](https://docs.unity3d.com/ScriptReference/Toggle.html) (Added in 1.2.2)
+49. [Slider](https://docs.unity3d.com/ScriptReference/Slider.html) (Added in 1.2.2)
+49. [Dropdown](https://docs.unity3d.com/ScriptReference/Dropdown.html) (Added in 1.2.2)
 
 [:sparkles: Suggest a data type that we have missed](https://github.com/EmpireAssets/SaveGamePro/issues)
 
