@@ -83,6 +83,9 @@ Let us sort it in Alphabetical:
 
 [:book: Learn How to Create your own data type saver?](https://github.com/EmpireAssets/SaveGamePro/wiki/How-to-create-custom-data-type%3F)
 
+## Supported Types Collections
+You can also save any of the [Supported Types](https://github.com/EmpireAssets/SaveGamePro/wiki#supported-types) in common collections such as 1D, 2D, 3D Arrays, Lists, Dictionaries, Hashtables, Stack, Queue, ...
+
 ## An Example
 You can save and load your game data using **`SaveGame`** class api:
 ```csharp
