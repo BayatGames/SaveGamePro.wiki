@@ -8,7 +8,7 @@ You can save everything and load it back see the supported types by Save Game Pr
 
 We currently support 47 types. you can suggest your new types to us.
 
-[:sparkles: Suggest a data type that we have missed](https://github.com/EmpireAssets/SaveGamePro/issues)
+[:sparkles: Suggest a data type that we have missed](https://github.com/BayatGames/SaveGamePro/issues)
 
 [Find the **Save Game Free** on Unity Asset Store](https://www.assetstore.unity3d.com/#!/content/81519)
 
@@ -79,12 +79,12 @@ Let us sort it in Alphabetical:
 49. [Slider](https://docs.unity3d.com/ScriptReference/UI.Slider.html) (Added in 1.2.2)
 49. [Dropdown](https://docs.unity3d.com/ScriptReference/UI.Dropdown.html) (Added in 1.2.2)
 
-[:sparkles: Suggest a data type that we have missed](https://github.com/EmpireAssets/SaveGamePro/issues)
+[:sparkles: Suggest a data type that we have missed](https://github.com/BayatGames/SaveGamePro/issues)
 
-[:book: Learn How to Create your own data type saver?](https://github.com/EmpireAssets/SaveGamePro/wiki/How-to-create-custom-data-type%3F)
+[:book: Learn How to Create your own data type saver?](https://github.com/BayatGames/SaveGamePro/wiki/How-to-create-custom-data-type%3F)
 
 ## Supported Types Collections
-You can also save any of the [Supported Types](https://github.com/EmpireAssets/SaveGamePro/wiki#supported-types) in common collections such as 1D, 2D, 3D Arrays, Lists, Dictionaries, Hashtables, Stack, Queue, ...
+You can also save any of the [Supported Types](https://github.com/BayatGames/SaveGamePro/wiki#supported-types) in common collections such as 1D, 2D, 3D Arrays, Lists, Dictionaries, Hashtables, Stack, Queue, ...
 
 ## An Example
 You can save and load your game data using **`SaveGame`** class api:
@@ -103,10 +103,10 @@ if (SaveGame.Exists ("mycharacter")) {
 ```
 It is very simple example that show how it is easy to use Save Game Pro to save and load game data.
 
-[Take a look at examples](https://github.com/EmpireAssets/SaveGamePro/wiki/Examples)
+[Take a look at examples](https://github.com/BayatGames/SaveGamePro/wiki/Examples)
 
 ## Tutorials
-[:book: How to save game levels progress?](https://github.com/EmpireAssets/SaveGamePro/wiki/How-to-save-game-levels-progress%3F)
+[:book: How to save game levels progress?](https://github.com/BayatGames/SaveGamePro/wiki/How-to-save-game-levels-progress%3F)
 
 ## API Documentation
 `SaveGame.Save<T> (string identifier, T data);`: Saves a data with the identifier.
@@ -129,9 +129,9 @@ It is very simple example that show how it is easy to use Save Game Pro to save 
 
 `SaveGame.Load2DArray<T> (string identifier, T[,] outputObjects);`: Loads an 2d array of data using the identifier and outputs the loaded data to the object.
 
-## We Are Waiting for You
+## Show your Support
 We are waiting for your **Reviews**, **Ratings** and **Comments**.
 
-Give us some feedback.
+---
 
-Made with :heart: by Bayat.
+Made with :heart: by [Bayat Games](https://github.com/BayatGames)
