@@ -89,11 +89,21 @@ public class LevelManager : MonoBehaviour
 
 	void Start ()
 	{
+		Load ();
+	}
+
+	void OnApplicationQuit ()
+	{
+		Save ();
+	}
+
+	void Save ()
+	{
 		SaveGame.Save<bool> ( m_CompletedLevels, "completedLevels" );
 		SaveGame.Save<bool> ( m_UnlockedLevels, "unlockedLevels" );
 	}
 
-	void OnApplicationQuit ()
+	void Load ()
 	{
 		m_CompletedLevels = SaveGame.LoadList<bool> ( "completedLevels" );
 		m_UnlockedLevels = SaveGame.LoadList<bool> ( "unlockedLevels" );
@@ -141,11 +151,21 @@ public class LevelManager : MonoBehaviour
 
 	void Start ()
 	{
+		Load ();
+	}
+
+	void OnApplicationQuit ()
+	{
+		Save ();
+	}
+
+	void Save ()
+	{
 		SaveGame.Save<bool> ( m_CompletedLevels, "completedLevels" );
 		SaveGame.Save<bool> ( m_UnlockedLevels, "unlockedLevels" );
 	}
 
-	void OnApplicationQuit ()
+	void Load ()
 	{
 		m_CompletedLevels = SaveGame.LoadList<bool> ( "completedLevels" );
 		m_UnlockedLevels = SaveGame.LoadList<bool> ( "unlockedLevels" );
@@ -296,11 +316,21 @@ public class LevelManager : MonoBehaviour
 
 	void Start ()
 	{
+		Load ();
+	}
+
+	void OnApplicationQuit ()
+	{
+		Save ();
+	}
+
+	void Save ()
+	{
 		SaveGame.Save<bool> ( m_CompletedLevels, "completedLevels" );
 		SaveGame.Save<bool> ( m_UnlockedLevels, "unlockedLevels" );
 	}
 
-	void OnApplicationQuit ()
+	void Load ()
 	{
 		m_CompletedLevels = SaveGame.LoadList<bool> ( "completedLevels" );
 		m_UnlockedLevels = SaveGame.LoadList<bool> ( "unlockedLevels" );
